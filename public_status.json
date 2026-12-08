@@ -1,10 +1,10 @@
 {
-  "status": "Idle",
-  "last_processed_candle": "2026-12-07T19:00:00+00:00",
+  "status": "Running",
+  "last_processed_candle": "2026-12-08T00:00:00+00:00",
   "gap_detected": true,
-  "missed_bars_estimate": 2,
-  "consecutive_failures": 3,
-  "last_error_category": "RuntimeError",
+  "missed_bars_estimate": 4,
+  "consecutive_failures": 0,
+  "last_error_category": null,
   "stop_condition_triggered": false,
   "live_funds": false
 }
